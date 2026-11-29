@@ -1,0 +1,24 @@
+{
+  "id": "external-test-room",
+  "version": 1,
+  "moduleUrl": "https://cdn.jsdelivr.net/gh/regtable/flow-chunk-editor-test@main/room.mjs",
+  "sourceUrl": "https://raw.githubusercontent.com/regtable/flow-chunk-editor-test/main/room.mjs",
+  "textureBase": "https://raw.githubusercontent.com/regtable/flow-chunk-editor-test/main/textures/",
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "bounds": {
+    "min": [
+      -3,
+      -0.2,
+      -3
+    ],
+    "max": [
+      3,
+      3,
+      3
+    ]
+  }
+}
