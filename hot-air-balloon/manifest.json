@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "moduleUrl": "https://cdn.jsdelivr.net/gh/regtable/flow-chunk-editor-test@4ef88e632fd9a54dc0a15458ae663ea310a4b19c/hot-air-balloon/lab.mjs",
+  "assetBase": "https://raw.githubusercontent.com/regtable/flow-chunk-editor-test/4ef88e632fd9a54dc0a15458ae663ea310a4b19c/hot-air-balloon/",
+  "sourceCommit": "4ef88e632fd9a54dc0a15458ae663ea310a4b19c",
+  "kind": "standalone-asset-lab"
+}
